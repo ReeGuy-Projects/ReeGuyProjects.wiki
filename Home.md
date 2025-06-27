@@ -1,1 +1,4 @@
-Hello and welcome to the "ReeGuy Projects" Wiki, I made this to include steps to add, for example, a custom bio in Minecraft Skin Stealer, or add your server to Minecraft Server Finder.
+# ReeGuy Projects Wiki
+Hello and welcome to the "ReeGuy Projects" Wiki, I made this to include steps to add, for example, how to use an edit the projects on ReeGuy Projects.
+
+Also huge thanks to all the people who've helped make this!
