@@ -2,7 +2,7 @@
 Minecraft skin finder is a tool to see Minecraft Bedrock and Java skins!
 
 ## How to download a players skin
-To download a Minecraft Bedrock or a Minecraft Java skin (or just preview it): you need to go to [projects.reeguy.com/projects/mcskinstealer/](https://projects.reeguy.com/projects/mcskinstealer/) search the username in question (Minecraft Bedrock users need to join a server with Geyser installed to check skins), and then you will be greeted by a preview of said skin and option to download the skin. 
+To download a Minecraft Bedrock or a Minecraft Java skin (or just preview it): Go to the URL: [projects.reeguy.com/projects/mcskinstealer/](https://projects.reeguy.com/projects/mcskinstealer/) and search the username in question! [Minecraft Bedrock users need to join a server with Geyser installed to check skins](https://github.com/anotherreeguy/reeguy-projects/wiki/Minecraft-Skin-Finder#how-does-this-work), and then you will be greeted by a preview of said skin and option to download the skin. 
 ## How to add a custom description.
 Email contact@reeguy.com with description of choice (and your username)!
 
